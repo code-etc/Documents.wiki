@@ -1,6 +1,21 @@
 #### docker 란
 
-기존의 가상 호스트를 사용하는 것이 아닌 호스트를 사용하는 컨테이너 기반의 가상화 도구
+~기존의 가상 호스트를 사용하는 것이 아닌 호스트를 사용하는 컨테이너 기반의 가상화 도구~
+> - 가상호스트는 도커상태에서도 제공됩니다.
+> - 기본적으로 설치시 `host.docker.internal` host 를 자동지정하기도 합니다.
+> - 이는 docker-dompose 등에서도 제공되며, docker 와 os host 간의 통신을 위해서 활용됩니다.
+
+#### Docker vs Virtual Machine
+
+> - 가상 호스트는 웹서버를 활용하여 `IP:Domain = 1:N` 을 제공하는 방식입니다.   
+> - 도커는 VHost 가 아닌 __Virtual Machine(이하 `VM`) 와 비교되는 기술__ 입니다.
+> - VM 의 특징은 다양한 OS 지원이지만, 이를 위해 Hypervisor(VM 기반) 위에 __OS 를 위한 자원의 소비량과 처리량 부담__ 이 큽니다.
+> - 이에 서버로 주로 이용되는 Unix 의 기본구성인 __Kernal 을 활용하여 경량화__ 하기로 합니다.
+> - Kernal 은 네트워크, 저장공간, 프로세스 등의 자원을 __Namespace 등을 기반으로 관리하도록__ 지원합니다.
+> - Docker 는 이러한 Kernal 의 관리기능을 활용하며, __각 논리적인 밀폐공간을 형성__ 해줍니다. 우리는 이를 `Container` 라고 부릅니다.
+> - Docker 의 장점은 별도 OS 를 위한 시스템의 부담이 없다는 것입니다. 더욱이 밀폐공간을 Kernal 의 __기본 기술로 제공하기에 안정성__ 이 좋습니다.
+> - 추가적으로 Docker 는 위와 같은 Container 기술 중 __가장 보편화된 프로젝트의 이름__ 입니다.
+> - Cotainer 기술규격은 보통 Open Container Initiative (이하 `OCI`) 란 명칭으로 __Cloud Foundation 에서 기준을 관리__ 하고 입니다.
 
 #### docker 명령어 
 
