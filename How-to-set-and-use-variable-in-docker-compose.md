@@ -17,6 +17,12 @@
 
 > Load `.env` file, if it is on directory that you command docker-compose`s CLI
 
+### 3. Linux shell mechanism `export`
+
+```sh
+export VARIABLE=VALUE
+```
+
 ## B. How to write, `.env` file
 
 ```sh
