@@ -1,4 +1,4 @@
-# How to set and use environment value in docker-compose
+# Docker-compose with `.env` (i.e. Linux shell mechanism)
 
 > It follows the Linux shell mechanism, like that `export variable`
 
